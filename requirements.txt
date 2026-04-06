@@ -1,0 +1,14 @@
+# Computer Vision & Hand Tracking
+opencv-python>=4.8.0
+mediapipe>=0.10.8
+
+# System Control
+pyautogui>=0.9.50
+pynput>=1.7.6
+
+# Voice Recognition
+SpeechRecognition>=3.10.0
+
+# Utility Libraries
+numpy>=1.24.0
+pillow>=10.0.0
